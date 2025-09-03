@@ -21,10 +21,10 @@
                 <h3><b>你好!</b></h3>
                 <h3><b>I'm Safa.</b></h3>
                 <p>
-                    I have always been curious about technology and spesifically
+                    <b>I have always been curious about technology and spesifically
                     computers. I like the journeys that goes from idea to results.
                     Therefore I enjoy spending my time improving myself on topics I am
-                    interested in.
+                    interested in.</b>
                 </p>
                 <div id="contact" class="row col-sm-12 col-md-12">
                     <a href="https://github.com/safacanmetin" target="_blank">
@@ -64,10 +64,20 @@
         <div class="row col-sm-12 col-md-12">
             <h3>The Journey</h3>
             <hr />
-            <div class="job-title" onclick="toggleDropdown()">
-                <p><b>Software Support Engineer at P.I. Works</b> <i>(2020-...)</i> </p>
+            <div class="job-title" onclick="toggleDropdown('job1-skills')">
+                <p><b>Data Engineer at OneDataLake</b> <i>(2025-...)</i> </p>
             </div>
-            <div id="skills-dropdown" class="dropdown-content">
+            <div id="job1-skills" class="dropdown-content">
+                <ul>
+                    <li>PL/SQL</li>
+                    <li>ETL</li>
+                    <li>Qlik Talend</li>
+                </ul>
+            </div>
+            <div class="job-title" onclick="toggleDropdown('job2-skills')">
+                <p><b>Software Support Engineer at P.I. Works</b> <i>(2020-2025)</i> </p>
+            </div>
+            <div id="job2-skills" class="dropdown-content">
                 <ul>
                     <li>PL/SQL</li>
                     <li>ETL</li>

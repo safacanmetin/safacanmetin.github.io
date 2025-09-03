@@ -24,8 +24,8 @@ window.onload = function() {
 
 
 
-function toggleDropdown() {
-  var dropdown = document.getElementById("skills-dropdown");
+function toggleDropdown(dropdownId) {
+  var dropdown = document.getElementById(dropdownId);
   var items = dropdown.querySelectorAll("li");
 
   // Toggle visibility
