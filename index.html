@@ -1,187 +1,371 @@
 <!DOCTYPE html>
-<html>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-
-<link rel="stylesheet" href="base.css">
-<script src="script.js"></script>
+<html lang="en">
 
 <head>
-    <title>Safa</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safa Can Metin — Data Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <script>
+        (function () {
+            const saved = localStorage.getItem("theme");
+            const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            const theme = saved || (prefersDark ? "dark" : "light");
+            document.documentElement.setAttribute("data-theme", theme);
+        })();
+    </script>
 </head>
 
 <body>
-    <div class="container">
-        <div class="">
-            <h3><b>你好!</b></h3>
-            <h3><b>I'm Safa.</b></h3>
-            <p><i> For me, technology isn't just a field—it's a playground for curiosity.</i></p>
-            <p>Taking an abstract idea and engineering it into a tangible, high-impact result.</p>
-            <p>Constant learning isn't a goal; it's my default state.            </p>
-            <div id="contact" class="">
-                <a href="https://github.com/safacanmetin" target="_blank">
-                    <button>
-                        <i class="fa fa-github"></i>
+    <div class="page-wrapper">
+        <header class="top-bar">
+            <span class="brand-tag">safa@portfolio:~$</span>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </header>
+
+        <main>
+            <section class="hero">
+                <p class="greeting">你好!</p>
+                <h1 class="hero-name">I'm Safa.</h1>
+                <h2 class="hero-role">A Data Engineer.</h2>
+                <p class="hero-focus">ETL Pipelines · Data Integration · SQL &amp; Cloud</p>
+
+                <div class="hero-bio">
+                    <p><em>For me, technology isn't just a field—it's a playground for curiosity.</em></p>
+                    <p>Taking an abstract idea and engineering it into a tangible, high-impact result. Constant learning isn't a goal; it's my default state.</p>
+                </div>
+
+                <div id="contact" class="contact-links">
+                    <a href="https://github.com/safacanmetin" target="_blank" rel="noopener noreferrer" class="contact-btn" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/safacanmetin/" target="_blank" rel="noopener noreferrer" class="contact-btn" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M4.98 3.5a2.48 2.48 0 1 0 0 4.96 2.48 2.48 0 0 0 0-4.96zM3 9h4v12H3V9zm7 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.62c0-1.34-.02-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V21h-4V9z"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:safacanmetin@gmail.com" class="contact-btn" aria-label="Email">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="quote-section" aria-label="Quote">
+                <blockquote id="quotebox" class="quote-box">
+                    <span id="quote-text"></span>
+                    <button type="button" class="quote-next" onclick="newQuote()" aria-label="Next quote" title="Next quote">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
                     </button>
-                </a>
-                <a href="https://www.linkedin.com/in/safacanmetin/" target="_blank">
-                    <button>
-                        <i class="fa fa-linkedin"></i>
-                    </button>
-                </a>
-                <a href="mailto:safacanmetin@gmail.com" target="_blank">
-                    <button>
-                        <i class="fa fa-envelope"></i>
-                    </button>
-                </a>
-            </div>
-        </div>
-        <div id="blockquote" class="row text-center">
-            <blockquote id="quotebox">
-                <a href="javascript:void(0);" class="icon" onclick="newQuote()">
-                    <i class="fa fa-caret-right"></i>
-                </a>
-            </blockquote>
-        </div>
+                </blockquote>
+            </section>
 
+            <section class="section" id="journey">
+                <div class="section-header">
+                    <h3 class="section-title">The Journey</h3>
+                    <span class="section-meta">DAG · Career Timeline</span>
+                </div>
 
-        <div class="row col-sm-12 col-md-12">
-            <h3>The Journey</h3>
-            <hr />
-            <div class="job-title" onclick="toggleDropdown('job1-skills')">
-                <p><b>Data Engineer at OneDataLake</b> <i>(2025-...)</i> </p>
-            </div>
-            <div id="job1-skills" class="dropdown-content">
-                <ul>
-                    <li>PL/SQL</li>
-                    <li>ETL</li>
-                    <li>Qlik Talend</li>
-                </ul>
-            </div>
-            <div class="job-title" onclick="toggleDropdown('job2-skills')">
-                <p><b>Software Support Engineer at P.I. Works</b> <i>(2020-2025)</i> </p>
-            </div>
-            <div id="job2-skills" class="dropdown-content">
-                <ul>
-                    <li>PL/SQL</li>
-                    <li>ETL</li>
-                    <li>Python</li>
-                    <li>Data Processing</li>
-                    <li>Oracle</li>
-                    <li>C#</li>
-                    <li>.NET</li>
-                    <li>Linux(RHEL)</li>
-                    <li>JIRA</li>
-                    <li>Gitlab</li>
-                    <li>Consul</li>
-                    <li>Ansible</li>
-                    <li>HAProxy</li>
-                    <li>RCA</li>
-                </ul>
-            </div>
-            <p><b>Graduated from Izmir University of Economics with a degree in
-                    EEE. </b> <i>(2020)</i> </p>
-            <p><b>Exchange Student at RTU-Computer Science in Latvia. </b>
-                <i>(2018)</i>
-            </p>
-        </div>
+                <div class="dag-timeline">
+                    <div class="dag-node is-active">
+                        <div class="dag-dot" aria-hidden="true"></div>
+                        <div class="dag-card">
+                            <button type="button" class="job-toggle" onclick="toggleDropdown('job1-skills', this)" aria-expanded="false" aria-controls="job1-skills">
+                                <div class="job-info">
+                                    <span class="job-role">Data Engineer at OneDataLake</span>
+                                    <span class="job-period">2025 – Present</span>
+                                </div>
+                                <span class="toggle-hint">
+                                    <span class="toggle-label">Skills</span>
+                                    <svg class="chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div id="job1-skills" class="dropdown-content">
+                                <div class="pill-group">
+                                    <span class="pill">Qlik Talend</span>
+                                    <span class="pill">Qlik Replicate</span>
+                                    <span class="pill">ETL</span>
+                                    <span class="pill">Python</span>
+                                    <span class="pill">Delta Lake</span>
+                                    <span class="pill">CDC</span>
+                                    <span class="pill">Control-M</span>
+                                    <span class="pill">DataStage</span>
+                                    <span class="pill">PL/SQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-        <div class="row col-sm-12 col-md-12 tech-stack-container">
-            <h3 class="title">Tech Stack</h3>
-            <hr class="tech-stack-divider" />
-            <ul class="tech-stack-list">
-                <li class="tech-stack-item">
-                    <span class="tech-stack-category">Data:</span>
-                    <span class="tech-stack-details">ETL, Data Processing, SQL, PL/SQL, Oracle, MySQL, MongoDB,
-                        Snowflake, DataVault, Hadoop, Spark, Hive, Kafka, Airflow, NiFi</span>
-                </li>
-                <li class="tech-stack-item">
-                    <span class="tech-stack-category">Programming:</span>
-                    <span class="tech-stack-details">Python, C#, .NET, JS, Django</span>
-                </li>
-                <li class="tech-stack-item">
-                    <span class="tech-stack-category">Tools & Platforms:</span>
-                    <span class="tech-stack-details">Azure Fundamentals(AZ-900), Linux (RHEL, CentOS, Ubuntu), JIRA,
-                        Confluence, Gitlab, Consul, ELK(ElasticSearch, LogStash, Kibana), Ansible</span>
-                </li>
-                <li class="tech-stack-item">
-                    <span class="tech-stack-category">Web Technologies:</span>
-                    <span class="tech-stack-details">Network Fundamentals, HAProxy, IIS, ARR, Nginx</span>
-                </li>
-                <li class="tech-stack-item">
-                    <span class="tech-stack-category">Soft Skills:</span>
-                    <span class="tech-stack-details">Problem Solving, Root Cause Analysis (RCA), Customer Experience &
-                        Communication</span>
-                </li>
-            </ul>
-        </div>
+                    <div class="dag-node">
+                        <div class="dag-dot" aria-hidden="true"></div>
+                        <div class="dag-card">
+                            <button type="button" class="job-toggle" onclick="toggleDropdown('job2-skills', this)" aria-expanded="false" aria-controls="job2-skills">
+                                <div class="job-info">
+                                    <span class="job-role">Software Support Engineer at P.I. Works</span>
+                                    <span class="job-period">2020 – 2025</span>
+                                </div>
+                                <span class="toggle-hint">
+                                    <span class="toggle-label">Skills</span>
+                                    <svg class="chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div id="job2-skills" class="dropdown-content">
+                                <div class="pill-group">
+                                    <span class="pill">PL/SQL</span>
+                                    <span class="pill">ETL</span>
+                                    <span class="pill">Python</span>
+                                    <span class="pill">Data Processing</span>
+                                    <span class="pill">Oracle</span>
+                                    <span class="pill">C#</span>
+                                    <span class="pill">.NET</span>
+                                    <span class="pill">Linux (RHEL)</span>
+                                    <span class="pill">JIRA</span>
+                                    <span class="pill">GitLab</span>
+                                    <span class="pill">Consul</span>
+                                    <span class="pill">Ansible</span>
+                                    <span class="pill">HAProxy</span>
+                                    <span class="pill">RCA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
+                    <div class="dag-node is-edu">
+                        <div class="dag-dot" aria-hidden="true"></div>
+                        <div class="dag-card dag-static">
+                            <div class="job-info">
+                                <span class="job-role">B.Sc. in Electrical &amp; Electronics Engineering — Izmir University of Economics</span>
+                                <span class="job-period">2020</span>
+                            </div>
+                        </div>
+                    </div>
 
-        <div class="row col-sm-12 col-md-12 projects-container">
-            <h3 class="title">Projects</h3>
-            <hr />
-            <ul class="project-list">
-                <li class="project-item">
-                    <span class="project-title">
-                        PIWorks EXA Plug and Play Module
-                    </span>
-                    <span class="project-details">
-                        <ul>
-                            <li>C#, .NET</li>
-                            <li>Developed PIWorks EVO platform - EXA product - Plug and Play module which offers optimal initial
-                                site configurations, PSC code assignments, initial neighbor relations for rapid and consistent
-                                network rollouts.</li>
+                    <div class="dag-node is-edu">
+                        <div class="dag-dot" aria-hidden="true"></div>
+                        <div class="dag-card dag-static">
+                            <div class="job-info">
+                                <span class="job-role">Exchange Student in Computer Science — Riga Technical University (Latvia)</span>
+                                <span class="job-period">2018</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="projects">
+                <div class="section-header">
+                    <h3 class="section-title">Projects</h3>
+                    <span class="section-meta">Selected Systems &amp; Pipelines</span>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h4 class="project-title">Skyline Medallion: End-to-End Banking Data Lakehouse</h4>
+                            <a href="https://github.com/safacanmetin/skyline-medallion" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                                </svg>
+                                <span>GitHub ↗</span>
+                            </a>
+                        </div>
+
+                        <div class="arch-flow" aria-label="Architecture flow">
+                            <span class="arch-node">GCS (Bronze)</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">Databricks · Delta (Silver)</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">BigQuery External (Gold)</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">Streamlit</span>
+                        </div>
+
+                        <div class="pill-group project-tags">
+                            <span class="pill">GCP (GCS, BigQuery)</span>
+                            <span class="pill">Databricks (PySpark)</span>
+                            <span class="pill">Delta Lake</span>
+                            <span class="pill">Unity Catalog</span>
+                            <span class="pill">Streamlit</span>
+                        </div>
+
+                        <ul class="project-bullets">
+                            <li><strong>Architecture &amp; Security:</strong> Designed a Medallion architecture (Bronze/Silver/Gold) on GCP; implemented IAM Role Impersonation and Unity Catalog for secure, keyless cloud integration.</li>
+                            <li><strong>Data Transformation:</strong> Developed Spark pipelines to process raw banking data into optimized Delta tables, reducing storage footprint via BigQuery External Tables.</li>
+                            <li><strong>Data Product Delivery:</strong> Built a Streamlit dashboard with a focus on UX &amp; Contextual Metadata, enabling non-technical stakeholders to interpret customer churn analytics efficiently.</li>
                         </ul>
-                    </span>
-                </li>
-                
-                <li class="project-item">
-                    <span class="project-title">
-                        Support Monitoring/Alarm Dashboard
-                    </span>
-                    <span class="project-details">
-                        <ul>
-                            <li>PHP, Laravel, jquery, Python</li>
-                            <li>Alarm tracking, scheduled reports, bar charts for aggregated and filtered information.</li>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h4 class="project-title">Pegasus Airlines End-to-End ETL Infrastructure</h4>
+                        </div>
+
+                        <div class="arch-flow" aria-label="Architecture flow">
+                            <span class="arch-node">GCS Buckets</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">Talend Studio / Cloud</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">PostgreSQL &amp; IBM Sybase</span>
+                            <span class="arch-meta">Orchestrated via Control-M</span>
+                        </div>
+
+                        <div class="pill-group project-tags">
+                            <span class="pill">Talend (Studio &amp; Cloud)</span>
+                            <span class="pill">BMC Control-M</span>
+                            <span class="pill">Python</span>
+                            <span class="pill">GCS</span>
+                            <span class="pill">PostgreSQL</span>
+                            <span class="pill">IBM Sybase</span>
+                        </div>
+
+                        <ul class="project-bullets">
+                            <li><strong>Pipeline Design:</strong> Architected end-to-end ETL flows using Talend Studio/Cloud, integrating GCS Buckets with PostgreSQL and IBM Sybase.</li>
+                            <li><strong>Efficiency:</strong> Developed Python scripts for bulk editing Talend jobs, significantly accelerating setup and development cycles.</li>
+                            <li><strong>Leadership:</strong> Solely responsible for technical delivery, project ETA management, and leading stakeholder meetings.</li>
                         </ul>
-                    </span>
-                </li>
+                    </article>
 
-                <li class="project-item">
-                    <span class="project-title">
-                        Enhancing Two-Photon Images for Anatomical Visualization using Super-Resolution
-                    </span>
-                    <span class="project-details">
-                        <ul>
-                            <li>MATLAB</li>
-                            <li>Bachelor Senior Project. Denoising and enhancing a large dataset of two-photon microscopy images
-                                with an optimized algorithm that contains noise filters,
-                                deep learning based methods, an iterative super resolution method and image registration.</li>
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h4 class="project-title">Azure Resume Website</h4>
+                        </div>
+
+                        <div class="arch-flow" aria-label="Architecture flow">
+                            <span class="arch-node">Azure DNS Zones</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">Azure Front Door (HTTPS)</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">Azure Blob Storage</span>
+                        </div>
+
+                        <div class="pill-group project-tags">
+                            <span class="pill">Azure Blob Storage</span>
+                            <span class="pill">Azure Front Door</span>
+                            <span class="pill">Azure DNS Zones</span>
+                        </div>
+
+                        <ul class="project-bullets">
+                            <li>Deployed a secure, high-performance static website on Azure Blob Storage. Optimized content delivery using Azure Front Door for load balancing and HTTPS, while managing custom domain configurations via Azure DNS Zones.</li>
                         </ul>
-                    </span>
-                </li>
-            </ul>
-        </div>
+                    </article>
 
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h4 class="project-title">EXA Plug and Play Module — PIWorks</h4>
+                        </div>
 
+                        <div class="arch-flow" aria-label="Architecture flow">
+                            <span class="arch-node">XML / SQLite Input</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">C# / .NET Rollout Engine</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">SQLite Output</span>
+                        </div>
 
-        
+                        <div class="pill-group project-tags">
+                            <span class="pill">C#</span>
+                            <span class="pill">.NET</span>
+                            <span class="pill">XML</span>
+                            <span class="pill">SQLite</span>
+                        </div>
 
+                        <ul class="project-bullets">
+                            <li>Developed a C#/.NET module for the PIWorks EVO platform to automate network rollouts. Engineered custom algorithms to process XML/SQLite inputs for base station configurations, ensuring rapid and consistent data output back to SQLite databases.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
 
+            <section class="section" id="tech-stack">
+                <div class="section-header">
+                    <h3 class="section-title">Tech Stack</h3>
+                    <span class="section-meta">Core Toolkit</span>
+                </div>
 
+                <div class="stack-grid">
+                    <div class="stack-row">
+                        <span class="stack-category">Data &amp; Cloud</span>
+                        <div class="pill-group">
+                            <span class="pill">GCP (GCS, BigQuery)</span>
+                            <span class="pill">Databricks</span>
+                            <span class="pill">Delta Lake</span>
+                            <span class="pill">PySpark / Spark</span>
+                            <span class="pill">Talend</span>
+                            <span class="pill">BMC Control-M</span>
+                            <span class="pill">Airflow</span>
+                            <span class="pill">Kafka</span>
+                            <span class="pill">Snowflake</span>
+                            <span class="pill">PostgreSQL</span>
+                            <span class="pill">Oracle / PL/SQL</span>
+                            <span class="pill">IBM Sybase</span>
+                            <span class="pill">Azure (AZ-900)</span>
+                        </div>
+                    </div>
 
-        <footer id="footer" class="footer text-right">
-            <p>©
-                <script>document.write(new Date().getFullYear())</script> <b>Safa Can Metin</b>
-            </p>
+                    <div class="stack-row">
+                        <span class="stack-category">Programming</span>
+                        <div class="pill-group">
+                            <span class="pill">Python</span>
+                            <span class="pill">SQL</span>
+                            <span class="pill">C# / .NET</span>
+                            <span class="pill">Streamlit</span>
+                            <span class="pill">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-row">
+                        <span class="stack-category">Ops &amp; Platforms</span>
+                        <div class="pill-group">
+                            <span class="pill">Linux (RHEL, Ubuntu)</span>
+                            <span class="pill">Ansible</span>
+                            <span class="pill">Consul</span>
+                            <span class="pill">ELK Stack</span>
+                            <span class="pill">GitLab</span>
+                            <span class="pill">HAProxy / Nginx</span>
+                            <span class="pill">JIRA</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer id="footer" class="footer">
+            <p>© <span id="year"></span> <strong>Safa Can Metin</strong></p>
         </footer>
-
     </div>
 
+    <script src="script.js"></script>
 </body>
 
 </html>
