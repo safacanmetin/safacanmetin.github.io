@@ -67,14 +67,8 @@ body {
 .top-bar {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    margin-bottom: 36px;
-}
-
-.brand-tag {
-    font-family: "JetBrains Mono", monospace;
-    font-size: 0.85rem;
-    color: var(--text-faint);
+    justify-content: flex-end;
+    margin-bottom: 24px;
 }
 
 .theme-toggle {
@@ -237,12 +231,6 @@ body {
     font-size: 1.25rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-}
-
-.section-meta {
-    font-family: "JetBrains Mono", monospace;
-    font-size: 0.76rem;
-    color: var(--text-faint);
 }
 
 /* DAG / Timeline */
