@@ -14,7 +14,7 @@ function newQuote() {
 
     const random = Math.floor(Math.random() * quotes.length);
 
-    document.getElementById("demo").innerHTML = quotes[random];
+    document.getElementById("quotebox").innerHTML = quotes[random];
 }
 
 window.onload = function() {

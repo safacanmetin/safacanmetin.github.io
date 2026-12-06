@@ -4,15 +4,13 @@ body{
 
 .container{
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    flex-direction: column;
     background-color: rgb(255, 255, 255);
     max-width: 95%;
     margin-top: 10px;
     margin-bottom: 15px;
-    border-right: 1px dashed #333;
-    border-left: 1px dashed #333;
 }
 
 ::selection{
@@ -39,21 +37,13 @@ button{
     
 }
 
-#photo-span{
-}
-
-#photo{
-    max-inline-size: 35rem;
-    position: relative;
-}
-
-#demo{
+#quotebox{
     background-color: rgba(204, 245, 255, 0.815);
     color: rgb(0, 0, 0);
 }
 
-
 #contact {
+    text-align: right;
     display: block;
     gap: 10px;   
 }
