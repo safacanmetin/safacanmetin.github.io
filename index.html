@@ -189,6 +189,44 @@
                 <div class="projects-grid">
                     <article class="project-card">
                         <div class="project-header">
+                            <h4 class="project-title">Sentinex-AML: Real-Time Banking Fraud &amp; AML Compliance Pipeline</h4>
+                            <span class="project-status" aria-label="Project status: Ongoing">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span>Ongoing</span>
+                            </span>
+                        </div>
+
+                        <div class="arch-flow" aria-label="Architecture flow">
+                            <span class="arch-node">Kafka (KRaft)</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">Spark 3.5 Streaming</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">MinIO · Iceberg &amp; Nessie</span>
+                            <span class="arch-arrow">→</span>
+                            <span class="arch-node">dbt-spark</span>
+                            <span class="arch-meta">Orchestrated via Airflow</span>
+                        </div>
+
+                        <div class="pill-group project-tags">
+                            <span class="pill">Apache Kafka (KRaft)</span>
+                            <span class="pill">Apache Spark 3.5</span>
+                            <span class="pill">Apache Iceberg</span>
+                            <span class="pill">Nessie Catalog</span>
+                            <span class="pill">MinIO</span>
+                            <span class="pill">dbt-spark</span>
+                            <span class="pill">Apache Airflow</span>
+                            <span class="pill">Docker</span>
+                        </div>
+
+                        <ul class="project-bullets">
+                            <li><strong>Streaming &amp; Fraud Detection:</strong> Building a low-latency Apache Kafka (KRaft) and Spark 3.5 Structured Streaming pipeline to detect impossible-travel POS anomalies and MASAK smurfing patterns across synthetic POS, ATM, e-commerce, and FAST transactions.</li>
+                            <li><strong>Lakehouse &amp; Compliance:</strong> Engineering a Medallion architecture on MinIO using Apache Iceberg and Nessie Catalog for Git-like data versioning, combined with KVKK-compliant PII masking (SHA-256 + salt), Dead Letter Queue (DLQ) fault isolation, and exactly-once semantics.</li>
+                            <li><strong>Transformation &amp; Orchestration:</strong> Developing dbt-spark risk models and data quality tests via Spark Thrift Server, orchestrated with Apache Airflow for end-to-end lineage and BDDK auditability in a containerized Docker environment.</li>
+                        </ul>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-header">
                             <h4 class="project-title">Skyline Medallion: End-to-End Banking Data Lakehouse</h4>
                             <a href="https://github.com/safacanmetin/skyline-medallion" target="_blank" rel="noopener noreferrer" class="project-link">
                                 <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
